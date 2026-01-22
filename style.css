@@ -1,0 +1,31 @@
+body {
+    text-align: center;
+    background-color: lightseagreen;
+    font-family: "Macondo", cursive;
+    font-weight: 400;
+    font-style: italic;
+    color: aliceblue;
+}
+
+#board {
+    background-color: lightcyan;
+    border-bottom: 20px solid rgb(102, 102, 102);
+}
+
+button {
+    width: 160px;
+    height: 45px;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 20px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+button:hover {
+    background-color: darkgreen;
+    color: lightgreen;
+}
+
